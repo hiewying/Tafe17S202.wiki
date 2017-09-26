@@ -1,6 +1,6 @@
-Members, Features and Roles
+Members, Functions and Roles
 
-| Name          | Feature         | Role             |
+| Name          | Function        | Role             |
 | ------------- | --------------- | ---------------- |
 | Hiew Ying San | Personal Info   | Programmer/Admin |
 | Daphne Tan    | Appointments    | Programmer/Web   |
