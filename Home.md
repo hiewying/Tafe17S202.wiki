@@ -1,4 +1,4 @@
-Welcome to the Tafe17S202 wiki!## Welcome to the Start Finance
+## Welcome to the Start Finance
 
 Open Project Community (OPC) is an open source community founded by the TAFECorp  which raised a project called Personal_Organizer and call for members to develop further from the initial development. The application started initially on the Start_Finance. 
 
