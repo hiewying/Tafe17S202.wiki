@@ -8,6 +8,9 @@
 **GitHub**  
 * a web-based Git or version control repository and Internet hosting service. It is mostly used for code. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features.  
   
+**Master**  
+* The default development branch. Whenever you create a git repository, a branch named "master" is created, and becomes the active branch.
+  
 **Merge**  
 * A powerful way to integrate changes from divergent branches. After forking the project history with git branch, git merge lets you put it back together again.
 
