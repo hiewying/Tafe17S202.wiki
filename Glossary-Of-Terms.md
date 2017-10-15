@@ -1,5 +1,9 @@
 **Branch**  
-* This command is your general-purpose branch administration tool. It lets you create isolated development environments within a single repository.
+* represents an independent line of development. Branches serve as an abstraction for the edit/stage/commit process discussed in Git Basics, the first module of this series.  
+  
+**Forking**  
+* Instead of using a single server-side repository to act as the “central” codebase, forking gives every developer a server-side repository. This means that each contributor has not one, but two Git repositories: a private local one and a public server-side one.
+
 
 **GitHub**  
 * a web-based Git or version control repository and Internet hosting service. It is mostly used for code. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features.  
